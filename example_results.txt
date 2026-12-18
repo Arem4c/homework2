@@ -1,0 +1,2 @@
+18.12.2026 21:20 Score: 0 Game: Tetris Result: GameOver
+18.12.2026 21:24 Score: 200 Game: Tetris Result: GameOver
